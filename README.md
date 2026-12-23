@@ -58,4 +58,5 @@ cd ~ && git clone https://github.com/JunghanShin/agx32devkit-flash-image.git
 
 ## 상태
 
-- 2026-12-23 작성. **실제 보드에는 아직 쓰지 않았습니다.** 모형 도구로 스크립트 흐름만 확인했습니다.
+- 2026-12-23 AGX Orin 32GB devkit의 NVMe SSD에 쓰고 부팅까지 확인했습니다.
+- 아직 확인하지 않은 것: eMMC 설치, `--erase`.
